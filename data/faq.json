@@ -1,0 +1,52 @@
+[
+  {
+    "id": "prazo-entrega",
+    "question": "Qual o prazo de entrega dos pedidos?",
+    "answer": "O prazo padrao de entrega e de 5 a 10 dias uteis para todo o Brasil, dependendo da regiao. Para a regiao Sudeste o prazo costuma ser de 3 a 6 dias uteis."
+  },
+  {
+    "id": "troca-devolucao",
+    "question": "Como faco para trocar ou devolver um produto?",
+    "answer": "Voce tem ate 7 dias corridos apos o recebimento para solicitar troca ou devolucao, conforme o Codigo de Defesa do Consumidor. Acesse 'Meus Pedidos' no site, selecione o pedido e clique em 'Solicitar troca/devolucao'."
+  },
+  {
+    "id": "formas-pagamento",
+    "question": "Quais formas de pagamento sao aceitas?",
+    "answer": "Aceitamos cartao de credito (em ate 12x), Pix (com 5% de desconto) e boleto bancario. Nao trabalhamos com pagamento na entrega."
+  },
+  {
+    "id": "cupom-desconto",
+    "question": "Como uso um cupom de desconto?",
+    "answer": "Insira o codigo do cupom no campo 'Cupom de desconto' durante o checkout, antes de finalizar o pagamento. Cada cupom so pode ser usado uma vez por cliente."
+  },
+  {
+    "id": "rastreio-pedido",
+    "question": "Como acompanho o status do meu pedido?",
+    "answer": "Voce pode acompanhar o status do pedido em 'Meus Pedidos' no site, ou perguntando aqui mesmo o numero do seu pedido que eu consulto para voce."
+  },
+  {
+    "id": "garantia-produto",
+    "question": "Os produtos tem garantia?",
+    "answer": "Todos os produtos possuem garantia legal de 90 dias contra defeitos de fabricacao. Produtos eletronicos contam ainda com garantia adicional do fabricante, informada na pagina do produto."
+  },
+  {
+    "id": "cancelamento-pedido",
+    "question": "Posso cancelar um pedido depois de finalizado?",
+    "answer": "Pedidos podem ser cancelados gratuitamente enquanto estiverem com status 'Processando pagamento' ou 'Em separacao'. Apos o envio, e necessario aguardar a entrega e solicitar devolucao."
+  },
+  {
+    "id": "frete-gratis",
+    "question": "Existe frete gratis?",
+    "answer": "Oferecemos frete gratis para compras acima de R$ 250 em todo o Brasil, exceto para as regioes Norte e Nordeste, onde o valor minimo e R$ 350."
+  },
+  {
+    "id": "alterar-endereco",
+    "question": "Posso alterar o endereco de entrega depois de comprar?",
+    "answer": "E possivel alterar o endereco somente enquanto o pedido estiver com status 'Processando pagamento'. Depois disso, o endereco nao pode mais ser alterado e recomendamos falar com um atendente."
+  },
+  {
+    "id": "falar-atendente",
+    "question": "Quero falar com um atendente humano",
+    "answer": "Claro, posso encaminhar sua conversa para um atendente humano. Ele entrara em contato o mais breve possivel."
+  }
+]
